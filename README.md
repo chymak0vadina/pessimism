@@ -102,6 +102,25 @@ If you haven't already, install [Node.js](https://nodejs.org/en).
 ```bash
 npm install -g markdownlint-cli
 ```
+## Local development
+
+This repository contains multiple SDKs and examples written in different languages.
+
+### Setup
+1. Clone the repository
+2. Install dependencies from the root:
+   - `pnpm install` **or**
+   - `npm install`
+
+### Development
+- Use a single package manager consistently.
+- Run the relevant build or test command for the SDK you are working on.
+
+### Optional preflight check
+Before starting, you can verify your environment:
+
+```bash
+bash scripts/preflight.sh
 
 ### Linting with markdownlint
 
